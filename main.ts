@@ -5,7 +5,10 @@
 // This small program is the registration entry point for a make.fun
 // meta bounty. The platform expects a BOUNTY.json file in a specific
 // output location, listing the bounty pages this repository is
-// contributing to.
+// contributing to. This round registers two activities at once:
+// "One Note on a Neighbor's Door About Last Night's Noise" and
+// "One Line From a Bus Stop Bench in the Rain", so the output must
+// name both bounty URLs, in that order, with neither omitted.
 //
 // What it does, in order:
 //   1. Locate BOUNTY.json sitting next to this source file, no matter
@@ -65,7 +68,10 @@ function loadRegistration(sourceDirectory) {
 }
 
 // Validate the parsed document and return the cleaned list of
-// bounty URLs. The rules are deliberately strict:
+// bounty URLs. Both activities registered by this repository must
+// survive validation as two distinct entries; collapsing them into
+// one, or listing either URL twice, would misstate the contribution
+// and is rejected below. The rules are deliberately strict:
 //   - the top level must be an object,
 //   - it must carry a "bounties" array,
 //   - that array must contain at least one entry,

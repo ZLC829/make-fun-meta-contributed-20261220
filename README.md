@@ -4,9 +4,12 @@
 
 ## About
 
-This repository registers a contribution to the make.fun bounty
-**One Note on a Neighbor's Door About Last Night's Noise**:
-https://make.fun/bounty/u-mellow-orca-60-1687-one-note-on-a-neighbor-s-door-f7b65de3
+This repository registers a contribution to two make.fun bounties:
+
+- **One Note on a Neighbor's Door About Last Night's Noise**:
+  https://make.fun/bounty/u-mellow-orca-60-1687-one-note-on-a-neighbor-s-door-f7b65de3
+- **One Line From a Bus Stop Bench in the Rain**:
+  https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-bus-stop-bench-c43e8948
 
 The single entry point, `main.ts`, reads the `BOUNTY.json` file that
 sits beside it, checks that every listed entry is a distinct,
